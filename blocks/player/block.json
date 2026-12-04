@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "webtospeech/player",
+	"version": "1.0.0",
+	"title": "WebtoSpeech Player",
+	"category": "media",
+	"icon": "controls-volumeon",
+	"description": "An audio player that reads this post aloud.",
+	"keywords": [ "audio", "listen", "text to speech", "podcast" ],
+	"textdomain": "webtospeech",
+	"attributes": {
+		"theme": {
+			"type": "string",
+			"enum": [ "", "auto", "light", "dark" ],
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false
+	},
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php"
+}
