@@ -1,8 +1,8 @@
-=== WebtoSpeech ===
+=== WebtoSpeech – Text to Speech Audio Player ===
 Contributors: nbedd2
 Tags: text to speech, audio, tts, accessibility, podcast
 Tested up to: 7.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -102,10 +102,16 @@ Yes. The player is plain HTML in your post and a script tag, so cached pages wor
 
 == Changelog ==
 
+= 1.0.1 =
+* The plugin is now called "WebtoSpeech – Text to Speech Audio Player". Nothing else changed.
+
 = 1.0.0 =
 * First release: automatic player on chosen post types, position and theme settings, home page verification, the `[webtospeech]` shortcode, the WebtoSpeech Player block, and a per-post switch to turn the player off.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+New name only. No changes to how the plugin works.
 
 = 1.0.0 =
 First release.
